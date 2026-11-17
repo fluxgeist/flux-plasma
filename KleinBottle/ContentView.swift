@@ -13,6 +13,10 @@ struct ContentView: View {
     @State private var showSave = false
     @State private var presetName = ""
     @State private var readout: String?
+    /// "deck" = the touch deck, "led" = the LED controller simulation.
+    @AppStorage("kb.layout") private var layout = "deck"
+    @AppStorage("kb.ledDensity") private var ledDensity = 144
+    @AppStorage("kb.ledDiffuser") private var ledDiffuser = 0.5
 
     var body: some View {
         GeometryReader { geo in
@@ -21,10 +25,19 @@ struct ContentView: View {
             Color.kbBackground.ignoresSafeArea()
 
             // The circle takes the full height; everything else lives in the corners beside it
-            AppDeck(host: host, chains: host.chainHost, readout: $readout) { loop in
-                pickerSlot = SlotChoice(id: loop)
+            if layout == "led" {
+                AppLEDDeck(host: host, chains: host.chainHost, readout: $readout,
+                           density: LEDSim.Density(rawValue: ledDensity) ?? .dots144,
+                           diffuser: ledDiffuser) { loop in
+                    pickerSlot = SlotChoice(id: loop)
+                }
+                .padding(.vertical, 4)
+            } else {
+                AppDeck(host: host, chains: host.chainHost, readout: $readout) { loop in
+                    pickerSlot = SlotChoice(id: loop)
+                }
+                .padding(.vertical, 4)
             }
-            .padding(.vertical, 4)
 
             VStack(alignment: .leading, spacing: 8) {
                 Text("FLUX PLASMA")
@@ -39,9 +52,13 @@ struct ContentView: View {
             .padding(12)
             .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .topLeading)
 
-            TopButtons(host: host) {
-                presetName = ""
-                showSave = true
+            VStack(alignment: .trailing, spacing: 14) {
+                TopButtons(host: host) {
+                    presetName = ""
+                    showSave = true
+                }
+                LayoutPanel(layout: $layout, density: $ledDensity, diffuser: $ledDiffuser,
+                            sizeNote: sizeNote(geo.size))
             }
             .scaleEffect(k, anchor: .topTrailing)
             .padding(12)
@@ -75,6 +92,80 @@ struct ContentView: View {
             Button("Save") { host.savePreset(named: presetName) }
             Button("Cancel", role: .cancel) {}
         }
+    }
+}
+
+extension ContentView {
+    /// Whether the LED controller shows at its true 19 cm, or how much smaller.
+    func sizeNote(_ screen: CGSize) -> String {
+        let room = min(screen.width, screen.height - 8)
+        let want = LEDSim.trueSidePoints
+        return want <= room + 0.5 ? "True size · 19 cm" : String(format: "Shown at %.0f%% of 19 cm", room / want * 100)
+    }
+}
+
+/// The LED controller simulation, at true physical size, driving the same engine and chains.
+struct AppLEDDeck: View {
+    @ObservedObject var host: KleinHost
+    @ObservedObject var chains: ChainHost
+    @Binding var readout: String?
+    let density: LEDSim.Density
+    let diffuser: Double
+    let onAdd: (Int) -> Void
+
+    var body: some View {
+        let effects = chains.chains.map { items in
+            items.map { EffectChip(id: $0.id, name: $0.name, bypassed: $0.bypassed) }
+        }
+        TrueSizeFit {
+            LEDDeck(model: host, effects: effects,
+                    onOpenEffect: { loop, id in chains.openWindow(loop: loop, id: id) },
+                    onAddEffect: onAdd,
+                    actions: EffectActions(
+                        bypass: { loop, id in chains.toggleBypass(loop: loop, id: id) },
+                        move: { loop, id, d in chains.moveEffect(loop: loop, id: id, by: d) },
+                        remove: { loop, id in chains.removeEffect(loop: loop, id: id) }),
+                    readout: $readout,
+                    density: density,
+                    diffuser: diffuser)
+        }
+    }
+}
+
+/// Top-right: switch between the touch deck and the LED controller, and the LED settings.
+struct LayoutPanel: View {
+    @Binding var layout: String
+    @Binding var density: Int
+    @Binding var diffuser: Double
+    let sizeNote: String
+
+    var body: some View {
+        VStack(alignment: .trailing, spacing: 8) {
+            Picker("Layout", selection: $layout) {
+                Text("Deck").tag("deck")
+                Text("LED").tag("led")
+            }
+            .pickerStyle(.segmented)
+            if layout == "led" {
+                Picker("LEDs", selection: $density) {
+                    Text("144").tag(144)
+                    Text("COB").tag(180)
+                    Text("Side").tag(1)
+                    Text("Crack").tag(2)
+                }
+                .pickerStyle(.segmented)
+                VStack(alignment: .leading, spacing: 2) {
+                    Text("DIFFUSER")
+                        .font(.caption2.weight(.bold).monospaced())
+                        .foregroundStyle(.secondary)
+                    Slider(value: $diffuser, in: 0...1)
+                }
+                Text(sizeNote)
+                    .font(.caption2.monospaced())
+                    .foregroundStyle(.secondary)
+            }
+        }
+        .frame(width: 200)
     }
 }
 
