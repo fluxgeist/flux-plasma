@@ -30,7 +30,7 @@ Go to **[Releases](../../releases/latest)** and download the file for your compu
 1. Open VCV Rack and choose **Help → Open user folder**.
 2. Open the plugins folder for your system: `plugins-lin-x64`, `plugins-win-x64`,
    `plugins-mac-arm64` or `plugins-mac-x64`.
-3. Put the `.vcvplugin` file in there. Don't unzip it.
+3. Put the `.vcvplugin` file in there.
 4. Restart Rack. It unpacks the file by itself.
 5. In the module browser, find **Fluxgeist → Flux Plasma**.
 
