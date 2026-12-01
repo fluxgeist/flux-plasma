@@ -93,5 +93,8 @@ jobs:
           name: Flux Plasma ${{ github.ref_name }} for VCV Rack 2
           body: |
             Flux Plasma, three-loop feedback mixer for VCV Rack 2.
-            Download the file for your computer, then see the install steps in the README on the repository's front page.
-          files: artifacts/**/*.vcvplugin
+            Download the .vcvplugin file for your computer, then see the install steps in the README on the repository's front page.
+            FluxPlasma-demo.vcv is a demo patch: open it in Rack with File > Open.
+          files: |
+            artifacts/**/*.vcvplugin
+            VCVRack/examples/*.vcv

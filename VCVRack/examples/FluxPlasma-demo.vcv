@@ -1,0 +1,2322 @@
+{
+  "modules": [
+    {
+      "id": 6473407264617519,
+      "plugin": "Valley",
+      "model": "Plateau",
+      "version": "2.4.5",
+      "params": [
+        {
+          "value": 0.0,
+          "id": 0
+        },
+        {
+          "value": 0.44699698686599731,
+          "id": 1
+        },
+        {
+          "value": 0.0,
+          "id": 2
+        },
+        {
+          "value": 10.0,
+          "id": 3
+        },
+        {
+          "value": 10.0,
+          "id": 4
+        },
+        {
+          "value": 0.5,
+          "id": 5
+        },
+        {
+          "value": 10.0,
+          "id": 6
+        },
+        {
+          "value": 0.5499500036239624,
+          "id": 7
+        },
+        {
+          "value": 10.0,
+          "id": 8
+        },
+        {
+          "value": 10.0,
+          "id": 9
+        },
+        {
+          "value": 0.0,
+          "id": 10
+        },
+        {
+          "value": 0.5,
+          "id": 11
+        },
+        {
+          "value": 0.5,
+          "id": 12
+        },
+        {
+          "value": 0.0,
+          "id": 13
+        },
+        {
+          "value": 0.0,
+          "id": 14
+        },
+        {
+          "value": 0.0,
+          "id": 15
+        },
+        {
+          "value": 0.0,
+          "id": 16
+        },
+        {
+          "value": 0.0,
+          "id": 17
+        },
+        {
+          "value": 0.0,
+          "id": 18
+        },
+        {
+          "value": 0.0,
+          "id": 19
+        },
+        {
+          "value": 0.0,
+          "id": 20
+        },
+        {
+          "value": 0.0,
+          "id": 21
+        },
+        {
+          "value": 0.0,
+          "id": 22
+        },
+        {
+          "value": 0.0,
+          "id": 23
+        },
+        {
+          "value": 0.0,
+          "id": 24
+        },
+        {
+          "value": 0.0,
+          "id": 25
+        },
+        {
+          "value": 0.0,
+          "id": 26
+        },
+        {
+          "value": 0.0,
+          "id": 27
+        },
+        {
+          "value": 0.0,
+          "id": 28
+        },
+        {
+          "value": 0.0,
+          "id": 29
+        },
+        {
+          "value": 1.0,
+          "id": 30
+        }
+      ],
+      "rightModuleId": 8360174950913833,
+      "data": {
+        "frozen": false,
+        "freezeToggle": false,
+        "panelStyle": 0,
+        "tuned": 0,
+        "diffuseInput": 1,
+        "preDelayCVSens": 0,
+        "inputSensitivity": 0,
+        "outputSaturation": 0
+      },
+      "pos": [
+        14,
+        -1
+      ]
+    },
+    {
+      "id": 7146071434105397,
+      "plugin": "Atomic",
+      "model": "RIG",
+      "version": "2.0.7",
+      "params": [
+        {
+          "value": 0.0,
+          "id": 0
+        },
+        {
+          "value": 0.0,
+          "id": 1
+        },
+        {
+          "value": 0.0,
+          "id": 2
+        },
+        {
+          "value": 0.0,
+          "id": 3
+        },
+        {
+          "value": 0.0,
+          "id": 4
+        },
+        {
+          "value": 0.0,
+          "id": 5
+        }
+      ],
+      "rightModuleId": 3030444441246638,
+      "data": {
+        "scenes": [],
+        "scene": 0,
+        "file": "/Users/fluxgeist/Library/Application Support/Rack2/plugins-mac-arm64/Atomic/rigs/02 Modulation/Meta-LFO.vcvs",
+        "note": "Experiment with RATEs and self patching for even more unpredictable behavior. ",
+        "clean": {
+          "models": [
+            "Atomic/CLK",
+            "Atomic/CRV",
+            "Atomic/SEQ",
+            "Atomic/SEQ",
+            "Atomic/SEQ",
+            "Atomic/SEQ",
+            "Atomic/SEQ",
+            "Atomic/CRV",
+            "Atomic/CRV",
+            "Atomic/CRV",
+            "Atomic/CRV",
+            "Atomic/CRV",
+            "Atomic/CRV",
+            "Atomic/SEQ",
+            "Atomic/CRV",
+            "Atomic/CRV",
+            "Atomic/CRV",
+            "Atomic/CRV",
+            "Atomic/SEQ",
+            "Atomic/ATN"
+          ],
+          "scenes": [],
+          "note": "Experiment with RATEs and self patching for even more unpredictable behavior. ",
+          "settings": [
+            {
+              "params": [
+                0.0,
+                120.0,
+                0.0,
+                4.0,
+                1.0,
+                1.0
+              ],
+              "data": "{\"blep\":false,\"ppqn\":1,\"rateFree\":false}"
+            },
+            {
+              "params": [
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ],
+              "data": ""
+            },
+            {
+              "params": [
+                1.0,
+                1.0,
+                -3.0,
+                0.0,
+                0.0,
+                0.0,
+                9.0,
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                1.0
+              ],
+              "data": "{\"rateFree\":false}"
+            },
+            {
+              "params": [
+                1.0,
+                0.0,
+                -5.0,
+                0.0,
+                0.0,
+                0.0,
+                9.0,
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                1.0
+              ],
+              "data": "{\"rateFree\":false}"
+            },
+            {
+              "params": [
+                1.0,
+                1.0,
+                -9.0,
+                0.0,
+                0.0,
+                0.0,
+                9.0,
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                1.0
+              ],
+              "data": "{\"rateFree\":false}"
+            },
+            {
+              "params": [
+                1.0,
+                1.0,
+                -11.0,
+                0.0,
+                0.0,
+                0.0,
+                9.0,
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                1.0
+              ],
+              "data": "{\"rateFree\":false}"
+            },
+            {
+              "params": [
+                1.0,
+                1.0,
+                -15.0,
+                0.0,
+                0.0,
+                0.0,
+                9.0,
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                1.0
+              ],
+              "data": "{\"rateFree\":false}"
+            },
+            {
+              "params": [
+                0.5,
+                10.0,
+                0.2951219379901886,
+                1.0,
+                1.0
+              ],
+              "data": ""
+            },
+            {
+              "params": [
+                0.44999998807907104,
+                10.0,
+                0.0,
+                1.0,
+                1.0
+              ],
+              "data": ""
+            },
+            {
+              "params": [
+                0.38693258166313171,
+                10.0,
+                0.47741043567657471,
+                1.0,
+                1.0
+              ],
+              "data": ""
+            },
+            {
+              "params": [
+                0.1668497771024704,
+                10.0,
+                0.67319828271865845,
+                1.0,
+                1.0
+              ],
+              "data": ""
+            },
+            {
+              "params": [
+                0.60000002384185791,
+                10.0,
+                0.0,
+                1.0,
+                1.0
+              ],
+              "data": ""
+            },
+            {
+              "params": [
+                0.51792746782302856,
+                10.0,
+                0.46391111612319946,
+                1.0,
+                1.0
+              ],
+              "data": ""
+            },
+            {
+              "params": [
+                1.0,
+                0.0,
+                -1.0,
+                0.0,
+                0.0,
+                0.0,
+                9.0,
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                1.0
+              ],
+              "data": "{\"rateFree\":false}"
+            },
+            {
+              "params": [
+                0.5,
+                10.0,
+                0.0,
+                1.0,
+                1.0
+              ],
+              "data": ""
+            },
+            {
+              "params": [
+                0.045127365738153458,
+                10.0,
+                0.0,
+                1.0,
+                1.0
+              ],
+              "data": ""
+            },
+            {
+              "params": [
+                0.31524717807769775,
+                10.0,
+                0.2572324275970459,
+                1.0,
+                1.0
+              ],
+              "data": ""
+            },
+            {
+              "params": [
+                0.24771244823932648,
+                10.0,
+                0.73974287509918213,
+                1.0,
+                1.0
+              ],
+              "data": ""
+            },
+            {
+              "params": [
+                0.0,
+                2.0,
+                -2.0,
+                0.0,
+                0.0,
+                0.0,
+                9.0,
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                1.0
+              ],
+              "data": "{\"rateFree\":false}"
+            },
+            {
+              "params": [
+                5.0,
+                0.5,
+                1.0,
+                0.0
+              ],
+              "data": "{\"arrowGuessed\":true}"
+            }
+          ]
+        }
+      },
+      "pos": [
+        23,
+        2
+      ]
+    },
+    {
+      "id": 722037147951649,
+      "plugin": "Atomic",
+      "model": "CRV",
+      "version": "2.0.7",
+      "params": [
+        {
+          "value": 0.34281700849533081,
+          "id": 0
+        },
+        {
+          "value": 10.0,
+          "id": 1
+        },
+        {
+          "value": 0.82681262493133545,
+          "id": 2
+        },
+        {
+          "value": 0.0,
+          "id": 3
+        },
+        {
+          "value": 1.0,
+          "id": 4
+        }
+      ],
+      "leftModuleId": 3030444441246638,
+      "rightModuleId": 884847414028992,
+      "pos": [
+        29,
+        2
+      ]
+    },
+    {
+      "id": 6222112754257606,
+      "plugin": "Atomic",
+      "model": "CRV",
+      "version": "2.0.7",
+      "params": [
+        {
+          "value": 0.96019250154495239,
+          "id": 0
+        },
+        {
+          "value": 10.0,
+          "id": 1
+        },
+        {
+          "value": 0.2951219379901886,
+          "id": 2
+        },
+        {
+          "value": 1.0,
+          "id": 3
+        },
+        {
+          "value": 1.0,
+          "id": 4
+        }
+      ],
+      "leftModuleId": 8138010539177705,
+      "rightModuleId": 3537949768910684,
+      "data": {
+        "shownEnd": 0.44999998807907104
+      },
+      "pos": [
+        47,
+        2
+      ]
+    },
+    {
+      "id": 3537949768910684,
+      "plugin": "Atomic",
+      "model": "CRV",
+      "version": "2.0.7",
+      "params": [
+        {
+          "value": 0.44999998807907104,
+          "id": 0
+        },
+        {
+          "value": 10.0,
+          "id": 1
+        },
+        {
+          "value": 0.0,
+          "id": 2
+        },
+        {
+          "value": 1.0,
+          "id": 3
+        },
+        {
+          "value": 1.0,
+          "id": 4
+        }
+      ],
+      "leftModuleId": 6222112754257606,
+      "rightModuleId": 1842176917632636,
+      "data": {
+        "shownEnd": 0.38693258166313171
+      },
+      "pos": [
+        50,
+        2
+      ]
+    },
+    {
+      "id": 1842176917632636,
+      "plugin": "Atomic",
+      "model": "CRV",
+      "version": "2.0.7",
+      "params": [
+        {
+          "value": 0.38693258166313171,
+          "id": 0
+        },
+        {
+          "value": 10.0,
+          "id": 1
+        },
+        {
+          "value": 0.47741043567657471,
+          "id": 2
+        },
+        {
+          "value": 1.0,
+          "id": 3
+        },
+        {
+          "value": 1.0,
+          "id": 4
+        }
+      ],
+      "leftModuleId": 3537949768910684,
+      "rightModuleId": 916918055322274,
+      "data": {
+        "shownEnd": 0.51323032379150391
+      },
+      "pos": [
+        53,
+        2
+      ]
+    },
+    {
+      "id": 916918055322274,
+      "plugin": "Atomic",
+      "model": "CRV",
+      "version": "2.0.7",
+      "params": [
+        {
+          "value": 0.1668497771024704,
+          "id": 0
+        },
+        {
+          "value": 10.0,
+          "id": 1
+        },
+        {
+          "value": 0.67319828271865845,
+          "id": 2
+        },
+        {
+          "value": 1.0,
+          "id": 3
+        },
+        {
+          "value": 1.0,
+          "id": 4
+        }
+      ],
+      "leftModuleId": 1842176917632636,
+      "rightModuleId": 5469044258563006,
+      "data": {
+        "shownEnd": 0.60000002384185791
+      },
+      "pos": [
+        56,
+        2
+      ]
+    },
+    {
+      "id": 5469044258563006,
+      "plugin": "Atomic",
+      "model": "CRV",
+      "version": "2.0.7",
+      "params": [
+        {
+          "value": 0.60000002384185791,
+          "id": 0
+        },
+        {
+          "value": 10.0,
+          "id": 1
+        },
+        {
+          "value": 0.0,
+          "id": 2
+        },
+        {
+          "value": 1.0,
+          "id": 3
+        },
+        {
+          "value": 1.0,
+          "id": 4
+        }
+      ],
+      "leftModuleId": 916918055322274,
+      "rightModuleId": 4177365748443783,
+      "data": {
+        "shownEnd": 0.51792746782302856
+      },
+      "pos": [
+        59,
+        2
+      ]
+    },
+    {
+      "id": 4177365748443783,
+      "plugin": "Atomic",
+      "model": "CRV",
+      "version": "2.0.7",
+      "params": [
+        {
+          "value": 0.51792746782302856,
+          "id": 0
+        },
+        {
+          "value": 10.0,
+          "id": 1
+        },
+        {
+          "value": 0.46391111612319946,
+          "id": 2
+        },
+        {
+          "value": 1.0,
+          "id": 3
+        },
+        {
+          "value": 1.0,
+          "id": 4
+        }
+      ],
+      "leftModuleId": 5469044258563006,
+      "rightModuleId": 8223533270625610,
+      "data": {
+        "shownEnd": 0.55110156536102295
+      },
+      "pos": [
+        62,
+        2
+      ]
+    },
+    {
+      "id": 6071213009611732,
+      "plugin": "Atomic",
+      "model": "CRV",
+      "version": "2.0.7",
+      "params": [
+        {
+          "value": 0.5,
+          "id": 0
+        },
+        {
+          "value": 10.0,
+          "id": 1
+        },
+        {
+          "value": 0.0,
+          "id": 2
+        },
+        {
+          "value": 1.0,
+          "id": 3
+        },
+        {
+          "value": 1.0,
+          "id": 4
+        }
+      ],
+      "leftModuleId": 7697679892113204,
+      "rightModuleId": 8192168371192328,
+      "data": {
+        "shownEnd": 0.34293192625045776
+      },
+      "pos": [
+        71,
+        2
+      ]
+    },
+    {
+      "id": 8192168371192328,
+      "plugin": "Atomic",
+      "model": "CRV",
+      "version": "2.0.7",
+      "params": [
+        {
+          "value": 0.045127365738153458,
+          "id": 0
+        },
+        {
+          "value": 10.0,
+          "id": 1
+        },
+        {
+          "value": 0.0,
+          "id": 2
+        },
+        {
+          "value": 1.0,
+          "id": 3
+        },
+        {
+          "value": 1.0,
+          "id": 4
+        }
+      ],
+      "leftModuleId": 6071213009611732,
+      "rightModuleId": 2064270529193689,
+      "data": {
+        "shownEnd": 0.695171058177948
+      },
+      "pos": [
+        74,
+        2
+      ]
+    },
+    {
+      "id": 2064270529193689,
+      "plugin": "Atomic",
+      "model": "CRV",
+      "version": "2.0.7",
+      "params": [
+        {
+          "value": 0.31524717807769775,
+          "id": 0
+        },
+        {
+          "value": 10.0,
+          "id": 1
+        },
+        {
+          "value": 0.2572324275970459,
+          "id": 2
+        },
+        {
+          "value": 1.0,
+          "id": 3
+        },
+        {
+          "value": 1.0,
+          "id": 4
+        }
+      ],
+      "leftModuleId": 8192168371192328,
+      "rightModuleId": 6094219770263677,
+      "data": {
+        "shownEnd": 0.79867887496948242
+      },
+      "pos": [
+        77,
+        2
+      ]
+    },
+    {
+      "id": 6094219770263677,
+      "plugin": "Atomic",
+      "model": "CRV",
+      "version": "2.0.7",
+      "params": [
+        {
+          "value": 0.24771244823932648,
+          "id": 0
+        },
+        {
+          "value": 10.0,
+          "id": 1
+        },
+        {
+          "value": 0.73974287509918213,
+          "id": 2
+        },
+        {
+          "value": 1.0,
+          "id": 3
+        },
+        {
+          "value": 1.0,
+          "id": 4
+        }
+      ],
+      "leftModuleId": 2064270529193689,
+      "rightModuleId": 2667692860408078,
+      "data": {
+        "shownEnd": 0.5
+      },
+      "pos": [
+        80,
+        2
+      ]
+    },
+    {
+      "id": 8306825538747597,
+      "plugin": "AudibleInstruments",
+      "model": "Warps",
+      "version": "2.0.0",
+      "params": [
+        {
+          "value": 6.4800877571105957,
+          "id": 0
+        },
+        {
+          "value": 0.71470725536346436,
+          "id": 1
+        },
+        {
+          "value": 0.0,
+          "id": 2
+        },
+        {
+          "value": 0.37839582562446594,
+          "id": 3
+        },
+        {
+          "value": 1.0,
+          "id": 4
+        }
+      ],
+      "leftModuleId": 8467352057832642,
+      "data": {
+        "shape": 0
+      },
+      "pos": [
+        37,
+        -2
+      ]
+    },
+    {
+      "id": 7697679892113204,
+      "plugin": "Atomic",
+      "model": "ATN",
+      "version": "2.0.7",
+      "params": [
+        {
+          "value": 4.9380893707275391,
+          "id": 0
+        },
+        {
+          "value": 0.49380895495414734,
+          "id": 1
+        },
+        {
+          "value": 1.0,
+          "id": 2
+        },
+        {
+          "value": 0.0,
+          "id": 3
+        }
+      ],
+      "leftModuleId": 8223533270625610,
+      "rightModuleId": 6071213009611732,
+      "data": {
+        "arrowGuessed": true
+      },
+      "pos": [
+        68,
+        2
+      ]
+    },
+    {
+      "id": 3593623059145097,
+      "plugin": "Atomic",
+      "model": "ATN",
+      "version": "2.0.7",
+      "params": [
+        {
+          "value": 5.1346306800842285,
+          "id": 0
+        },
+        {
+          "value": 0.53311711549758911,
+          "id": 1
+        },
+        {
+          "value": 1.0,
+          "id": 2
+        },
+        {
+          "value": 0.0,
+          "id": 3
+        }
+      ],
+      "leftModuleId": 2667692860408078,
+      "data": {
+        "arrowGuessed": true
+      },
+      "pos": [
+        86,
+        2
+      ]
+    },
+    {
+      "id": 8360174950913833,
+      "plugin": "Fluxgeist",
+      "model": "FluxPlasma",
+      "version": "2.1.0",
+      "params": [
+        {
+          "value": 0.0,
+          "id": 0
+        },
+        {
+          "value": 0.0,
+          "id": 1
+        },
+        {
+          "value": 0.8021818995475769,
+          "id": 2
+        },
+        {
+          "value": 0.5,
+          "id": 3
+        },
+        {
+          "value": 0.5,
+          "id": 4
+        },
+        {
+          "value": 0.5,
+          "id": 5
+        },
+        {
+          "value": 0.0,
+          "id": 6
+        },
+        {
+          "value": 0.0,
+          "id": 7
+        },
+        {
+          "value": 0.0,
+          "id": 8
+        },
+        {
+          "value": 1.0,
+          "id": 9
+        },
+        {
+          "value": 1.0,
+          "id": 10
+        },
+        {
+          "value": 1.0,
+          "id": 11
+        },
+        {
+          "value": 0.0,
+          "id": 12
+        },
+        {
+          "value": 0.0,
+          "id": 13
+        },
+        {
+          "value": 0.0,
+          "id": 14
+        },
+        {
+          "value": 0.0,
+          "id": 15
+        },
+        {
+          "value": 0.0,
+          "id": 16
+        },
+        {
+          "value": 0.0,
+          "id": 17
+        },
+        {
+          "value": 0.0,
+          "id": 18
+        },
+        {
+          "value": 0.0,
+          "id": 19
+        },
+        {
+          "value": 0.0,
+          "id": 20
+        },
+        {
+          "value": 1.0,
+          "id": 21
+        },
+        {
+          "value": 1.0,
+          "id": 22
+        },
+        {
+          "value": 1.0,
+          "id": 23
+        },
+        {
+          "value": 0.0,
+          "id": 24
+        },
+        {
+          "value": 1.0,
+          "id": 25
+        },
+        {
+          "value": 0.0,
+          "id": 26
+        },
+        {
+          "value": 0.0,
+          "id": 27
+        },
+        {
+          "value": 0.0,
+          "id": 28
+        },
+        {
+          "value": 0.0,
+          "id": 29
+        },
+        {
+          "value": 0.75609004497528076,
+          "id": 30
+        },
+        {
+          "value": 0.0,
+          "id": 31
+        },
+        {
+          "value": 0.0,
+          "id": 32
+        },
+        {
+          "value": 0.62694859504699707,
+          "id": 33
+        },
+        {
+          "value": 0.0,
+          "id": 34
+        },
+        {
+          "value": 1.0,
+          "id": 35
+        },
+        {
+          "value": 0.0,
+          "id": 36
+        },
+        {
+          "value": 0.52744764089584351,
+          "id": 37
+        },
+        {
+          "value": 0.48579239845275879,
+          "id": 38
+        },
+        {
+          "value": 0.0,
+          "id": 39
+        },
+        {
+          "value": 0.70709997415542603,
+          "id": 40
+        },
+        {
+          "value": 0.70709997415542603,
+          "id": 41
+        }
+      ],
+      "leftModuleId": 6473407264617519,
+      "rightModuleId": 208809466033078,
+      "pos": [
+        26,
+        -1
+      ]
+    },
+    {
+      "id": 7987560934533411,
+      "plugin": "AudibleInstruments",
+      "model": "Braids",
+      "version": "2.0.0",
+      "params": [
+        {
+          "value": 0.078633293509483337,
+          "id": 0
+        },
+        {
+          "value": -1.0,
+          "id": 1
+        },
+        {
+          "value": 0.0,
+          "id": 2
+        },
+        {
+          "value": 0.80662643909454346,
+          "id": 3
+        },
+        {
+          "value": 0.0,
+          "id": 4
+        },
+        {
+          "value": 0.63139134645462036,
+          "id": 5
+        },
+        {
+          "value": 0.61426961421966553,
+          "id": 6
+        }
+      ],
+      "leftModuleId": 4601444440561896,
+      "rightModuleId": 5755210123386512,
+      "data": {
+        "settings": [
+          28,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "lowCpu": false
+      },
+      "pos": [
+        33,
+        0
+      ]
+    },
+    {
+      "id": 3030444441246638,
+      "plugin": "Atomic",
+      "model": "CLK",
+      "version": "2.0.7",
+      "params": [
+        {
+          "value": 0.0,
+          "id": 0
+        },
+        {
+          "value": 240.0,
+          "id": 1
+        },
+        {
+          "value": 0.0,
+          "id": 2
+        },
+        {
+          "value": -3.0,
+          "id": 3
+        },
+        {
+          "value": 1.0,
+          "id": 4
+        },
+        {
+          "value": 1.0,
+          "id": 5
+        }
+      ],
+      "leftModuleId": 7146071434105397,
+      "rightModuleId": 722037147951649,
+      "data": {
+        "ppqn": 1,
+        "blep": false,
+        "rateFree": false
+      },
+      "pos": [
+        26,
+        2
+      ]
+    },
+    {
+      "id": 884847414028992,
+      "plugin": "Atomic",
+      "model": "SEQ",
+      "version": "2.0.7",
+      "params": [
+        {
+          "value": 1.0,
+          "id": 0
+        },
+        {
+          "value": 1.0,
+          "id": 1
+        },
+        {
+          "value": -7.0,
+          "id": 2
+        },
+        {
+          "value": 0.0,
+          "id": 3
+        },
+        {
+          "value": 0.0,
+          "id": 4
+        },
+        {
+          "value": 0.0,
+          "id": 5
+        },
+        {
+          "value": 9.0,
+          "id": 6
+        },
+        {
+          "value": 0.0,
+          "id": 7
+        },
+        {
+          "value": 0.0,
+          "id": 8
+        },
+        {
+          "value": 0.0,
+          "id": 9
+        },
+        {
+          "value": 1.0,
+          "id": 10
+        },
+        {
+          "value": 0.0,
+          "id": 11
+        },
+        {
+          "value": 1.0,
+          "id": 12
+        }
+      ],
+      "leftModuleId": 722037147951649,
+      "rightModuleId": 4824090409695893,
+      "data": {
+        "rateFree": false
+      },
+      "pos": [
+        32,
+        2
+      ]
+    },
+    {
+      "id": 4824090409695893,
+      "plugin": "Atomic",
+      "model": "SEQ",
+      "version": "2.0.7",
+      "params": [
+        {
+          "value": 1.0,
+          "id": 0
+        },
+        {
+          "value": 0.0,
+          "id": 1
+        },
+        {
+          "value": -13.0,
+          "id": 2
+        },
+        {
+          "value": 0.0,
+          "id": 3
+        },
+        {
+          "value": 0.0,
+          "id": 4
+        },
+        {
+          "value": 0.0,
+          "id": 5
+        },
+        {
+          "value": 9.0,
+          "id": 6
+        },
+        {
+          "value": 0.0,
+          "id": 7
+        },
+        {
+          "value": 0.0,
+          "id": 8
+        },
+        {
+          "value": 0.0,
+          "id": 9
+        },
+        {
+          "value": 1.0,
+          "id": 10
+        },
+        {
+          "value": 0.0,
+          "id": 11
+        },
+        {
+          "value": 1.0,
+          "id": 12
+        }
+      ],
+      "leftModuleId": 884847414028992,
+      "rightModuleId": 948483004465520,
+      "data": {
+        "rateFree": false
+      },
+      "pos": [
+        35,
+        2
+      ]
+    },
+    {
+      "id": 948483004465520,
+      "plugin": "Atomic",
+      "model": "SEQ",
+      "version": "2.0.7",
+      "params": [
+        {
+          "value": 1.0,
+          "id": 0
+        },
+        {
+          "value": 0.0,
+          "id": 1
+        },
+        {
+          "value": -20.0,
+          "id": 2
+        },
+        {
+          "value": 0.0,
+          "id": 3
+        },
+        {
+          "value": 0.0,
+          "id": 4
+        },
+        {
+          "value": 0.0,
+          "id": 5
+        },
+        {
+          "value": 9.0,
+          "id": 6
+        },
+        {
+          "value": 0.0,
+          "id": 7
+        },
+        {
+          "value": 0.0,
+          "id": 8
+        },
+        {
+          "value": 0.0,
+          "id": 9
+        },
+        {
+          "value": 1.0,
+          "id": 10
+        },
+        {
+          "value": 0.0,
+          "id": 11
+        },
+        {
+          "value": 1.0,
+          "id": 12
+        }
+      ],
+      "leftModuleId": 4824090409695893,
+      "rightModuleId": 7877051345890445,
+      "data": {
+        "rateFree": false
+      },
+      "pos": [
+        38,
+        2
+      ]
+    },
+    {
+      "id": 7877051345890445,
+      "plugin": "Atomic",
+      "model": "SEQ",
+      "version": "2.0.7",
+      "params": [
+        {
+          "value": 1.0,
+          "id": 0
+        },
+        {
+          "value": 0.0,
+          "id": 1
+        },
+        {
+          "value": -12.0,
+          "id": 2
+        },
+        {
+          "value": 0.0,
+          "id": 3
+        },
+        {
+          "value": 0.0,
+          "id": 4
+        },
+        {
+          "value": 0.0,
+          "id": 5
+        },
+        {
+          "value": 9.0,
+          "id": 6
+        },
+        {
+          "value": 0.0,
+          "id": 7
+        },
+        {
+          "value": 0.0,
+          "id": 8
+        },
+        {
+          "value": 0.0,
+          "id": 9
+        },
+        {
+          "value": 1.0,
+          "id": 10
+        },
+        {
+          "value": 0.0,
+          "id": 11
+        },
+        {
+          "value": 1.0,
+          "id": 12
+        }
+      ],
+      "leftModuleId": 948483004465520,
+      "rightModuleId": 8138010539177705,
+      "data": {
+        "rateFree": false
+      },
+      "pos": [
+        41,
+        2
+      ]
+    },
+    {
+      "id": 8138010539177705,
+      "plugin": "Atomic",
+      "model": "SEQ",
+      "version": "2.0.7",
+      "params": [
+        {
+          "value": 1.0,
+          "id": 0
+        },
+        {
+          "value": 0.0,
+          "id": 1
+        },
+        {
+          "value": -15.0,
+          "id": 2
+        },
+        {
+          "value": 0.0,
+          "id": 3
+        },
+        {
+          "value": 0.0,
+          "id": 4
+        },
+        {
+          "value": 0.0,
+          "id": 5
+        },
+        {
+          "value": 9.0,
+          "id": 6
+        },
+        {
+          "value": 0.0,
+          "id": 7
+        },
+        {
+          "value": 0.0,
+          "id": 8
+        },
+        {
+          "value": 0.0,
+          "id": 9
+        },
+        {
+          "value": 1.0,
+          "id": 10
+        },
+        {
+          "value": 0.0,
+          "id": 11
+        },
+        {
+          "value": 1.0,
+          "id": 12
+        }
+      ],
+      "leftModuleId": 7877051345890445,
+      "rightModuleId": 6222112754257606,
+      "data": {
+        "rateFree": false
+      },
+      "pos": [
+        44,
+        2
+      ]
+    },
+    {
+      "id": 8223533270625610,
+      "plugin": "Atomic",
+      "model": "SEQ",
+      "version": "2.0.7",
+      "params": [
+        {
+          "value": 1.0,
+          "id": 0
+        },
+        {
+          "value": 0.0,
+          "id": 1
+        },
+        {
+          "value": -1.0,
+          "id": 2
+        },
+        {
+          "value": 0.0,
+          "id": 3
+        },
+        {
+          "value": 0.0,
+          "id": 4
+        },
+        {
+          "value": 0.0,
+          "id": 5
+        },
+        {
+          "value": 9.0,
+          "id": 6
+        },
+        {
+          "value": 0.0,
+          "id": 7
+        },
+        {
+          "value": 0.0,
+          "id": 8
+        },
+        {
+          "value": 0.0,
+          "id": 9
+        },
+        {
+          "value": 1.0,
+          "id": 10
+        },
+        {
+          "value": 0.0,
+          "id": 11
+        },
+        {
+          "value": 1.0,
+          "id": 12
+        }
+      ],
+      "leftModuleId": 4177365748443783,
+      "rightModuleId": 7697679892113204,
+      "data": {
+        "rateFree": false
+      },
+      "pos": [
+        65,
+        2
+      ]
+    },
+    {
+      "id": 2667692860408078,
+      "plugin": "Atomic",
+      "model": "SEQ",
+      "version": "2.0.7",
+      "params": [
+        {
+          "value": 0.0,
+          "id": 0
+        },
+        {
+          "value": 0.0,
+          "id": 1
+        },
+        {
+          "value": -2.0,
+          "id": 2
+        },
+        {
+          "value": 0.0,
+          "id": 3
+        },
+        {
+          "value": 0.0,
+          "id": 4
+        },
+        {
+          "value": 0.0,
+          "id": 5
+        },
+        {
+          "value": 9.0,
+          "id": 6
+        },
+        {
+          "value": 0.0,
+          "id": 7
+        },
+        {
+          "value": 0.0,
+          "id": 8
+        },
+        {
+          "value": 0.0,
+          "id": 9
+        },
+        {
+          "value": 1.0,
+          "id": 10
+        },
+        {
+          "value": 0.0,
+          "id": 11
+        },
+        {
+          "value": 1.0,
+          "id": 12
+        }
+      ],
+      "leftModuleId": 6094219770263677,
+      "rightModuleId": 3593623059145097,
+      "data": {
+        "rateFree": false
+      },
+      "pos": [
+        83,
+        2
+      ]
+    },
+    {
+      "id": 7251951859571209,
+      "plugin": "Core",
+      "model": "AudioInterface2",
+      "version": "2.6.6",
+      "params": [
+        {
+          "value": 0.37386122345924377,
+          "id": 0
+        }
+      ],
+      "data": {
+        "audio": {
+          "driver": 5,
+          "deviceName": "MacBook Pro Speakers",
+          "sampleRate": 48000.0,
+          "blockSize": 256,
+          "inputOffset": 0,
+          "outputOffset": 0
+        },
+        "dcFilter": true
+      },
+      "pos": [
+        88,
+        -1
+      ]
+    },
+    {
+      "id": 208809466033078,
+      "plugin": "Fundamental",
+      "model": "Delay",
+      "version": "2.6.4",
+      "params": [
+        {
+          "value": 0.90022706985473633,
+          "id": 0
+        },
+        {
+          "value": 0.14400407671928406,
+          "id": 1
+        },
+        {
+          "value": 0.76920187473297119,
+          "id": 2
+        },
+        {
+          "value": 1.0,
+          "id": 3
+        },
+        {
+          "value": 0.0,
+          "id": 4
+        },
+        {
+          "value": 0.0,
+          "id": 5
+        },
+        {
+          "value": 0.0,
+          "id": 6
+        },
+        {
+          "value": 0.0,
+          "id": 7
+        }
+      ],
+      "leftModuleId": 8360174950913833,
+      "pos": [
+        74,
+        -1
+      ]
+    },
+    {
+      "id": 4601444440561896,
+      "plugin": "Fundamental",
+      "model": "SEQ3",
+      "version": "2.6.4",
+      "params": [
+        {
+          "value": 1.0,
+          "id": 0
+        },
+        {
+          "value": 0.0,
+          "id": 1
+        },
+        {
+          "value": 0.0,
+          "id": 2
+        },
+        {
+          "value": 8.0,
+          "id": 3
+        },
+        {
+          "value": 0.0,
+          "id": 4
+        },
+        {
+          "value": -1.5131778717041016,
+          "id": 5
+        },
+        {
+          "value": -1.5859375,
+          "id": 6
+        },
+        {
+          "value": 2.0448040962219238,
+          "id": 7
+        },
+        {
+          "value": 5.7083964347839355,
+          "id": 8
+        },
+        {
+          "value": 0.96630275249481201,
+          "id": 9
+        },
+        {
+          "value": -3.5501699447631836,
+          "id": 10
+        },
+        {
+          "value": 5.507530689239502,
+          "id": 11
+        },
+        {
+          "value": 0.0,
+          "id": 12
+        },
+        {
+          "value": 0.0,
+          "id": 13
+        },
+        {
+          "value": 0.0,
+          "id": 14
+        },
+        {
+          "value": 0.0,
+          "id": 15
+        },
+        {
+          "value": 0.0,
+          "id": 16
+        },
+        {
+          "value": 0.0,
+          "id": 17
+        },
+        {
+          "value": 0.0,
+          "id": 18
+        },
+        {
+          "value": 0.0,
+          "id": 19
+        },
+        {
+          "value": 0.0,
+          "id": 20
+        },
+        {
+          "value": 0.0,
+          "id": 21
+        },
+        {
+          "value": 0.0,
+          "id": 22
+        },
+        {
+          "value": 0.0,
+          "id": 23
+        },
+        {
+          "value": 0.0,
+          "id": 24
+        },
+        {
+          "value": 0.0,
+          "id": 25
+        },
+        {
+          "value": 0.0,
+          "id": 26
+        },
+        {
+          "value": 0.0,
+          "id": 27
+        },
+        {
+          "value": 0.0,
+          "id": 28
+        },
+        {
+          "value": 0.0,
+          "id": 29
+        },
+        {
+          "value": 0.0,
+          "id": 30
+        },
+        {
+          "value": 0.0,
+          "id": 31
+        },
+        {
+          "value": 0.0,
+          "id": 32
+        },
+        {
+          "value": 0.0,
+          "id": 33
+        },
+        {
+          "value": 0.0,
+          "id": 34
+        },
+        {
+          "value": 0.0,
+          "id": 35
+        },
+        {
+          "value": 1.0,
+          "id": 36
+        },
+        {
+          "value": 1.0,
+          "id": 37
+        },
+        {
+          "value": 0.0,
+          "id": 38
+        }
+      ],
+      "rightModuleId": 7987560934533411,
+      "data": {
+        "running": true,
+        "gates": [
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "clockPassthrough": false
+      },
+      "pos": [
+        11,
+        0
+      ]
+    },
+    {
+      "id": 5755210123386512,
+      "plugin": "Fundamental",
+      "model": "Quantizer",
+      "version": "2.6.4",
+      "params": [
+        {
+          "value": 0.0,
+          "id": 0
+        }
+      ],
+      "leftModuleId": 7987560934533411,
+      "data": {
+        "enabledNotes": [
+          true,
+          false,
+          true,
+          false,
+          true,
+          true,
+          false,
+          true,
+          false,
+          true,
+          false,
+          true
+        ]
+      },
+      "pos": [
+        49,
+        0
+      ]
+    },
+    {
+      "id": 8467352057832642,
+      "plugin": "AudibleInstruments",
+      "model": "Braids",
+      "version": "2.0.0",
+      "params": [
+        {
+          "value": 0.0,
+          "id": 0
+        },
+        {
+          "value": -1.3953311443328857,
+          "id": 1
+        },
+        {
+          "value": 0.0,
+          "id": 2
+        },
+        {
+          "value": 0.5,
+          "id": 3
+        },
+        {
+          "value": 0.0,
+          "id": 4
+        },
+        {
+          "value": 0.5,
+          "id": 5
+        },
+        {
+          "value": 0.33864840865135193,
+          "id": 6
+        }
+      ],
+      "rightModuleId": 8306825538747597,
+      "data": {
+        "settings": [
+          16,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "lowCpu": false
+      },
+      "pos": [
+        21,
+        -2
+      ]
+    }
+  ],
+  "cables": [
+    {
+      "id": 3064557489589835,
+      "outputModuleId": 8223533270625610,
+      "outputId": 1,
+      "inputModuleId": 2667692860408078,
+      "inputId": 4,
+      "color": "#f3374b"
+    },
+    {
+      "id": 2189847861938462,
+      "outputModuleId": 8467352057832642,
+      "outputId": 0,
+      "inputModuleId": 8306825538747597,
+      "inputId": 5,
+      "color": "#00b56e"
+    },
+    {
+      "id": 8883048968990169,
+      "outputModuleId": 8138010539177705,
+      "outputId": 1,
+      "inputModuleId": 6222112754257606,
+      "inputId": 1,
+      "color": "#ffb437"
+    },
+    {
+      "id": 3316064929078935,
+      "outputModuleId": 4601444440561896,
+      "outputId": 1,
+      "inputModuleId": 5755210123386512,
+      "inputId": 0,
+      "color": "#00b56e"
+    },
+    {
+      "id": 702951472806775,
+      "outputModuleId": 4601444440561896,
+      "outputId": 13,
+      "inputModuleId": 7987560934533411,
+      "inputId": 0,
+      "color": "#f3374b"
+    },
+    {
+      "id": 7911606604407741,
+      "outputModuleId": 5755210123386512,
+      "outputId": 0,
+      "inputModuleId": 7987560934533411,
+      "inputId": 1,
+      "color": "#ffb437"
+    },
+    {
+      "id": 417423749326249,
+      "outputModuleId": 7877051345890445,
+      "outputId": 1,
+      "inputModuleId": 916918055322274,
+      "inputId": 1,
+      "color": "#8b4ade"
+    },
+    {
+      "id": 6406551704505374,
+      "outputModuleId": 884847414028992,
+      "outputId": 1,
+      "inputModuleId": 8192168371192328,
+      "inputId": 1,
+      "color": "#f3374b"
+    },
+    {
+      "id": 1123189541277837,
+      "outputModuleId": 948483004465520,
+      "outputId": 1,
+      "inputModuleId": 2064270529193689,
+      "inputId": 1,
+      "color": "#f3374b"
+    },
+    {
+      "id": 5872990815920380,
+      "outputModuleId": 4824090409695893,
+      "outputId": 1,
+      "inputModuleId": 6094219770263677,
+      "inputId": 1,
+      "color": "#ffb437"
+    },
+    {
+      "id": 1938932065661177,
+      "outputModuleId": 8360174950913833,
+      "outputId": 2,
+      "inputModuleId": 6473407264617519,
+      "inputId": 0,
+      "color": "#f3374b"
+    },
+    {
+      "id": 3966269451267832,
+      "outputModuleId": 8360174950913833,
+      "outputId": 5,
+      "inputModuleId": 6473407264617519,
+      "inputId": 1,
+      "color": "#ffb437"
+    },
+    {
+      "id": 6235753179360087,
+      "outputModuleId": 6473407264617519,
+      "outputId": 0,
+      "inputModuleId": 8360174950913833,
+      "inputId": 2,
+      "color": "#00b56e"
+    },
+    {
+      "id": 1043137110119995,
+      "outputModuleId": 6473407264617519,
+      "outputId": 1,
+      "inputModuleId": 8360174950913833,
+      "inputId": 5,
+      "color": "#3695ef"
+    },
+    {
+      "id": 3260385155433677,
+      "outputModuleId": 8360174950913833,
+      "outputId": 3,
+      "inputModuleId": 8306825538747597,
+      "inputId": 4,
+      "color": "#8b4ade"
+    },
+    {
+      "id": 8791190116813509,
+      "outputModuleId": 8306825538747597,
+      "outputId": 0,
+      "inputModuleId": 8360174950913833,
+      "inputId": 3,
+      "color": "#f3374b"
+    },
+    {
+      "id": 3740898265535082,
+      "outputModuleId": 8306825538747597,
+      "outputId": 0,
+      "inputModuleId": 8360174950913833,
+      "inputId": 6,
+      "color": "#ffb437"
+    },
+    {
+      "id": 4784961597649042,
+      "outputModuleId": 8360174950913833,
+      "outputId": 6,
+      "inputModuleId": 8306825538747597,
+      "inputId": 4,
+      "color": "#00b56e"
+    },
+    {
+      "id": 4385767268388843,
+      "outputModuleId": 8360174950913833,
+      "outputId": 4,
+      "inputModuleId": 208809466033078,
+      "inputId": 4,
+      "color": "#3695ef"
+    },
+    {
+      "id": 6628909189363794,
+      "outputModuleId": 8360174950913833,
+      "outputId": 7,
+      "inputModuleId": 208809466033078,
+      "inputId": 4,
+      "color": "#8b4ade"
+    },
+    {
+      "id": 5015363708025987,
+      "outputModuleId": 208809466033078,
+      "outputId": 1,
+      "inputModuleId": 8360174950913833,
+      "inputId": 4,
+      "color": "#f3374b"
+    },
+    {
+      "id": 570030375063366,
+      "outputModuleId": 208809466033078,
+      "outputId": 1,
+      "inputModuleId": 8360174950913833,
+      "inputId": 7,
+      "color": "#ffb437"
+    },
+    {
+      "id": 5479844754905302,
+      "outputModuleId": 7987560934533411,
+      "outputId": 0,
+      "inputModuleId": 8360174950913833,
+      "inputId": 0,
+      "color": "#00b56e"
+    },
+    {
+      "id": 3213621983788981,
+      "outputModuleId": 7987560934533411,
+      "outputId": 0,
+      "inputModuleId": 8360174950913833,
+      "inputId": 1,
+      "color": "#3695ef"
+    },
+    {
+      "id": 8790776622444541,
+      "outputModuleId": 8360174950913833,
+      "outputId": 0,
+      "inputModuleId": 7251951859571209,
+      "inputId": 0,
+      "color": "#8b4ade"
+    },
+    {
+      "id": 176124931140636,
+      "outputModuleId": 8360174950913833,
+      "outputId": 1,
+      "inputModuleId": 7251951859571209,
+      "inputId": 1,
+      "color": "#f3374b"
+    }
+  ]
+}

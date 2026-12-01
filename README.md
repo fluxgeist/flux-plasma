@@ -47,7 +47,18 @@ Run this in Terminal, then restart Rack:
 xattr -dr com.apple.quarantine ~/Library/Application\ Support/Rack2/plugins-mac-*/Fluxgeist*
 ```
 
-### 3. Patch it
+### 3. Try the demo patch
+
+The release also has **`FluxPlasma-demo.vcv`**: a sequenced Braids voice into Flux Plasma, with Plateau reverb in
+loop A, Warps in loop B, a delay in loop C, and an Atomic modulation rig.
+
+1. Download it, then in Rack choose **File → Open** and pick it.
+2. Besides Flux Plasma it uses modules from **Valley**, **Atomic**, **Audible Instruments** and
+   **Fundamental**. If any are missing, Rack lists them when the patch opens. Add them from the
+   [VCV Library](https://library.vcvrack.com) and open the patch again.
+3. Click the **AUDIO** module and choose your own audio device. The patch was saved with a MacBook's speakers.
+
+### 4. Patch it yourself
 
 - **IN L/R → OUT L/R:** the main signal. A mono input feeds both sides.
 - **Each loop (A, B, C)** has **SEND** and **RETURN** jacks. Patch SEND through any modules
