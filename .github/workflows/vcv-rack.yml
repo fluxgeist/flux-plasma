@@ -1,0 +1,63 @@
+# Builds the Flux Plasma VCV Rack module (VCVRack/) for every platform.
+# Results: the run's Artifacts, one .vcvplugin per platform.
+name: VCV Rack plugin
+
+on:
+  push:
+    paths:
+      - 'VCVRack/**'
+      - '.github/workflows/vcv-rack.yml'
+  workflow_dispatch:
+
+jobs:
+  build:
+    # Linux and Windows, with VCV's cross-compiling toolchain (Linux builds on an Ubuntu 16.04 base,
+    # so the plugin loads on old and new distros alike)
+    name: ${{ matrix.platform }}
+    runs-on: ubuntu-latest
+    container:
+      image: ghcr.io/qno/rack-plugin-toolchain-win-linux
+      options: --user root
+    strategy:
+      fail-fast: false
+      matrix:
+        platform: [lin-x64, win-x64]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build plugin
+        run: |
+          export PLUGIN_DIR=$GITHUB_WORKSPACE/VCVRack
+          cd /home/build/rack-plugin-toolchain
+          make plugin-build-${{ matrix.platform }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: FluxPlasma-${{ matrix.platform }}
+          path: /home/build/rack-plugin-toolchain/plugin-build/*.vcvplugin
+          if-no-files-found: error
+
+  build-mac:
+    name: mac-${{ matrix.platform }}
+    runs-on: macos-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        platform: [arm64, x64]
+    defaults:
+      run:
+        working-directory: VCVRack
+    steps:
+      - uses: actions/checkout@v4
+      - name: Get Rack SDK
+        run: |
+          curl -fL -o "$HOME/Rack-SDK.zip" "https://vcvrack.com/downloads/Rack-SDK-latest-mac-x64+arm64.zip"
+          unzip -q "$HOME/Rack-SDK.zip" -d "$HOME"
+      - name: Build plugin
+        run: |
+          export RACK_DIR="$HOME/Rack-SDK"
+          if [ "${{ matrix.platform }}" = "arm64" ]; then export CROSS_COMPILE=arm64-apple-darwin; else export CROSS_COMPILE=x86_64-apple-darwin; fi
+          make -j3 dist
+      - uses: actions/upload-artifact@v4
+        with:
+          name: FluxPlasma-mac-${{ matrix.platform }}
+          path: VCVRack/dist/*.vcvplugin
+          if-no-files-found: error

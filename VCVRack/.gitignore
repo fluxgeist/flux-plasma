@@ -1,0 +1,12 @@
+build/
+dist/
+Rack-SDK/
+Rack-SDK.zip
+plugin.so
+plugin.dylib
+plugin.dll
+test/engine_test
+test/stress
+test/*.f32
+test/params.txt
+__pycache__/
