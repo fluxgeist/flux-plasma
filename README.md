@@ -65,5 +65,6 @@ Levels: 5 V = full scale.
 ### Building it yourself
 
 See [`VCVRack/README.md`](VCVRack/README.md). Every push that changes `VCVRack/` builds all four
-platforms on GitHub (**Actions → VCV Rack plugin**). Pushing a tag such as `v2.0.1`, the same as the
-version in `VCVRack/plugin.json`, publishes a new Release with all four files.
+platforms on GitHub (**Actions → VCV Rack plugin**). To publish a new version: raise `version` in
+`VCVRack/plugin.json`, then on GitHub choose **Releases → Draft a new release**, create a tag `v` + that
+version (for example `v2.0.1`) and publish. The four files are attached a few minutes later.
