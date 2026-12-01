@@ -13,7 +13,7 @@ knob = Image.alpha_composite(render(f'{CL}/RoundSmallBlackKnob_bg.svg'), render(
 jack = render(f'{CL}/PJ301M-dark.svg'); btn = render(f'{CL}/VCVButton_0.svg'); bez = render(f'{CL}/VCVBezel.svg')
 sw3 = render(f'{CL}/CKSSThree_1.svg'); screw = render(f'{CL}/ScrewBlack.svg')
 kinds = {'knob': ['PRE','MAKEUP','HPF','LPF','PHASE','FB','LOOPMS','PADX','PADY','DRY','WET','MASTER'],
-         'jack': ['SEND_L','SEND_R','RET_L','RET_R','FB_CV','PADX_CV','PADY_CV','IN_L','IN_R','PING_IN','OUT_L','OUT_R'],
+         'jack': ['SEND_L','SEND_R','RET_L','RET_R','FB_CV','PRE_CV','PADX_CV','PADY_CV','IN_L','IN_R','PING_IN','OUT_L','OUT_R'],
          'btn': ['ON','SLOPE','INV','SAFETY'], 'bez': ['PING_BTN'], 'sw3': ['TRAILS']}
 imgs = {'knob': knob, 'jack': jack, 'btn': btn, 'bez': bez, 'sw3': sw3}
 d = ImageDraw.Draw(panel)

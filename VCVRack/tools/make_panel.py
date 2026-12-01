@@ -64,7 +64,7 @@ BORDERS = [30.0, 150.0, 270.0]
 SEND_OFF = 34.0    # sends at t +- 34
 IN_OFF = 22.0      # SELF and PRE at t -+ 22
 CV_OFF = 52.0      # send CV jacks toward the slice borders
-# SELF CV sits at the slice centre on the inner ring
+IN_CV_OFF = 44.0   # SELF CV and PRE CV beside their knobs, toward the slice borders
 
 def polar(r, deg):
     a = math.radians(deg)
@@ -73,6 +73,7 @@ def polar(r, deg):
 fb = [None] * 9
 fbcv = [None] * 9
 pre = [None] * 3
+precv = [None] * 3
 for i in range(3):
     t = SLICE[i]
     nxt, prv = (i + 1) % 3, (i + 2) % 3
@@ -81,11 +82,13 @@ for i in range(3):
     fbcv[i * 3 + nxt] = polar(R_SEND, t + CV_OFF)
     fbcv[i * 3 + prv] = polar(R_SEND, t - CV_OFF)
     fb[i * 3 + i] = polar(R_IN, t - IN_OFF)            # SELF
-    fbcv[i * 3 + i] = polar(R_IN, t)
+    fbcv[i * 3 + i] = polar(R_IN, t - IN_CV_OFF)
     pre[i] = polar(R_IN, t + IN_OFF)
+    precv[i] = polar(R_IN, t + IN_CV_OFF)
 pos['FB'] = fb
 pos['FB_CV'] = fbcv
 pos['PRE'] = pre
+pos['PRE_CV'] = precv
 DISP = (CX - R_DISP, CY - R_DISP, 2 * R_DISP, 2 * R_DISP)
 pos['DISPLAY'] = [(DISP[0], DISP[1])]
 
@@ -214,8 +217,9 @@ for i in range(3):
     for lab, deg in (('SELF', t - IN_OFF), ('PRE', t + IN_OFF)):
         lx, ly = polar(R_IN + 6.6, deg)
         els.append(text(lab, lx, ly, 1.55, 'middle', LOOP_SILVER[i], 'semi'))
-    lx, ly = polar(R_IN + 8.0, t)
-    els.append(text('SELF CV', lx, ly, 1.1, 'middle', DIM, 'semi'))
+    for deg in (t - IN_CV_OFF, t + IN_CV_OFF):
+        lx, ly = polar(R_IN + 6.4, deg)
+        els.append(text('CV', lx, ly, 1.2, 'middle', DIM, 'semi'))
     # small "CV" marks outside the send CV jacks
     for deg in (t + CV_OFF, t - CV_OFF):
         lx, ly = polar(R_SEND + 6.4, deg)

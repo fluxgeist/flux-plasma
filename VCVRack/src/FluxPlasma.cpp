@@ -68,6 +68,7 @@ struct FluxPlasma : Module {
 		PADX_CV_INPUT,
 		PADY_CV_INPUT,
 		PING_INPUT,
+		ENUMS(PRE_CV_INPUT, 3),  // added in 2.2.0; at the end so older patches keep their cables
 		INPUTS_LEN
 	};
 	enum OutputId {
@@ -115,6 +116,7 @@ struct FluxPlasma : Module {
 			configSwitch(SLOPE_PARAM + i, 0.f, 1.f, 0.f, L + "filter slope", {"6 dB/oct", "12 dB/oct"});
 			configSwitch(INV_PARAM + i, 0.f, 1.f, 0.f, L + "return polarity", {"Normal", "Inverted"});
 			configSwitch(ON_PARAM + i, 0.f, 1.f, 1.f, L + "on", {"Off", "On"});
+			configInput(PRE_CV_INPUT + i, L + "pre CV (0-10 V adds the full range)");
 			configInput(RET_L_INPUT + i, L + "return left (patching it = TRACK on)");
 			configInput(RET_R_INPUT + i, L + "return right (normalled to left)");
 			configOutput(SEND_L_OUTPUT + i, L + "send left");
@@ -156,7 +158,7 @@ struct FluxPlasma : Module {
 	void readControls() {
 		flux::Params& p = engine.p;
 		for (int i = 0; i < 3; i++) {
-			p.pre[i] = params[PRE_PARAM + i].getValue();
+			p.pre[i] = clamp(params[PRE_PARAM + i].getValue() + inputs[PRE_CV_INPUT + i].getVoltageSum() / 10.f, 0.f, 1.f);
 			p.makeup[i] = params[MAKEUP_PARAM + i].getValue();
 			p.hpf[i] = params[HPF_PARAM + i].getValue();
 			p.lpf[i] = params[LPF_PARAM + i].getValue();
@@ -410,6 +412,7 @@ struct FluxPlasmaWidget : ModuleWidget {
 		using namespace layout;
 		addParam(createLightParamCentered<VCVLightLatch<MediumSimpleLight<LoopLight<I>>>>(mm2px(ON[I]), module, M::ON_PARAM + I, M::ON_LIGHT + I));
 		addParam(createParamCentered<RoundSmallBlackKnob>(mm2px(PRE[I]), module, M::PRE_PARAM + I));
+		addInput(createInputCentered<DarkPJ301MPort>(mm2px(PRE_CV[I]), module, M::PRE_CV_INPUT + I));
 		addParam(createParamCentered<RoundSmallBlackKnob>(mm2px(MAKEUP[I]), module, M::MAKEUP_PARAM + I));
 		addParam(createParamCentered<RoundSmallBlackKnob>(mm2px(HPF[I]), module, M::HPF_PARAM + I));
 		addParam(createParamCentered<RoundSmallBlackKnob>(mm2px(LPF[I]), module, M::LPF_PARAM + I));

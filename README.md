@@ -67,7 +67,7 @@ loop A, Warps in loop B, a delay in loop C, and an Atomic modulation rig.
 - **The deck (middle)** is laid out like the app's circle: **A** up-right, **B** at the bottom, **C** up-left.
   - **Outer ring:** each loop's two sends, labelled with where they go (→B, →C…). Each has a CV jack beside it
     (0–10 V adds the full range).
-  - **Inner ring:** each loop's **SELF** feedback and **PRE** (input level), with a SELF CV jack between them.
+  - **Inner ring:** each loop's **SELF** feedback and **PRE** (input level), each with a CV jack beside it.
   - **Centre:** the plasma display. Drag the glowing puck to choose how much of each loop you hear
     (or use PAD X / PAD Y and their CV).
 - **PING** (button or trigger) kicks all loops with a short noise burst. Turn up SELF and sends, then ping.
