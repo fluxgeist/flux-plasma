@@ -1,0 +1,69 @@
+# Flux Plasma
+
+A three-loop feedback mixer by Fluxgeist: three loops (A, B, C) that feed into each other,
+each with its own filters, phase, makeup gain and an optional external effect.
+
+This repository contains:
+
+| Folder | What |
+|---|---|
+| `KleinBottle/`, `KleinBottleAU/`, `Shared/` | The iPad app and AUv3 plugin (Xcode project `KleinBottle.xcodeproj`) |
+| `VCVRack/` | The **VCV Rack 2 module** |
+
+---
+
+## VCV Rack module: download and install
+
+### 1. Download
+
+Go to **[Releases](../../releases/latest)** and download the file for your computer:
+
+| Your computer | File |
+|---|---|
+| Linux | `Fluxgeist-…-lin-x64.vcvplugin` |
+| Windows | `Fluxgeist-…-win-x64.vcvplugin` |
+| Mac with Apple silicon (M1 or newer) | `Fluxgeist-…-mac-arm64.vcvplugin` |
+| Mac with Intel | `Fluxgeist-…-mac-x64.vcvplugin` |
+
+### 2. Install
+
+1. Open VCV Rack and choose **Help → Open user folder**.
+2. Open the plugins folder for your system: `plugins-lin-x64`, `plugins-win-x64`,
+   `plugins-mac-arm64` or `plugins-mac-x64`.
+3. Put the `.vcvplugin` file in there. Don't unzip it.
+4. Restart Rack. It unpacks the file by itself.
+5. In the module browser, find **Fluxgeist → Flux Plasma**.
+
+Where the user folder usually is:
+
+- **Linux:** `~/.local/share/Rack2`
+- **Windows:** `Documents\Rack2`
+- **Mac:** `~/Library/Application Support/Rack2`
+
+**Mac only:** if the module doesn't show up, macOS has probably blocked the downloaded file.
+Run this in Terminal, then restart Rack:
+
+```
+xattr -dr com.apple.quarantine ~/Library/Application\ Support/Rack2/plugins-mac-*/Fluxgeist*
+```
+
+### 3. Patch it
+
+- **IN L/R → OUT L/R:** the main signal. A mono input feeds both sides.
+- **Each loop (A, B, C)** has **SEND** and **RETURN** jacks. Patch SEND through any modules
+  (delay, filter, reverb…) back into RETURN to put them inside that loop. With RETURN empty, the loop
+  runs through its own short **LOOP ms** delay.
+- **Feedback grid:** rows are *from*, columns are *to*, and the diagonal is each loop's **SELF**
+  feedback. Every knob has a CV input (0–10 V adds the full range).
+- **Display:** drag the glowing puck to choose how much of each loop you hear (or use PAD X / PAD Y and their CV).
+- **PING** (button or trigger) kicks all loops with a short noise burst. Turn up SELF and sends, then ping.
+- **SAFETY** on = soft clipping everywhere. **TRAILS** sets what keeps running when you switch a loop off.
+- Right-click → **Panic** clears all loops.
+
+Levels: 5 V = full scale.
+
+### Building it yourself
+
+See [`VCVRack/README.md`](VCVRack/README.md). Every push that changes `VCVRack/` builds all four
+platforms on GitHub (**Actions → VCV Rack plugin**). Pushing a tag such as `v2.0.1`, the same as the
+version in `VCVRack/plugin.json`, publishes a new Release with all four files.

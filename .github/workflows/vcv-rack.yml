@@ -4,6 +4,10 @@ name: VCV Rack plugin
 
 on:
   push:
+    branches:
+      - '**'
+    tags:
+      - 'v*'
     paths:
       - 'VCVRack/**'
       - '.github/workflows/vcv-rack.yml'
@@ -64,3 +68,28 @@ jobs:
           name: FluxPlasma-mac-${{ matrix.platform }}
           path: VCVRack/dist/*.vcvplugin
           if-no-files-found: error
+
+  release:
+    # Pushing a tag like v2.0.1 (matching VCVRack/plugin.json) publishes a Release with all four files
+    name: Publish release
+    if: startsWith(github.ref, 'refs/tags/v')
+    needs: [build, build-mac]
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check the tag matches the plugin version
+        run: |
+          v=$(jq -r .version VCVRack/plugin.json)
+          if [ "v$v" != "${GITHUB_REF_NAME}" ]; then echo "Tag ${GITHUB_REF_NAME} does not match plugin.json version $v"; exit 1; fi
+      - uses: actions/download-artifact@v4
+        with:
+          path: artifacts
+      - uses: softprops/action-gh-release@v2
+        with:
+          name: Flux Plasma ${{ github.ref_name }} for VCV Rack 2
+          body: |
+            Flux Plasma, three-loop feedback mixer for VCV Rack 2.
+            Download the file for your computer, then see the install steps in the README on the repository's front page.
+          files: artifacts/**/*.vcvplugin
