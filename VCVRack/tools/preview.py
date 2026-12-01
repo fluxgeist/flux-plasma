@@ -25,7 +25,7 @@ for kind, names in kinds.items():
 for x, y in lay['pos']['METER_S'] + lay['pos']['METER_R']:
     d.ellipse([x*S-6, y*S-6, x*S+6, y*S+6], fill=(150, 120, 255, 255))
 dx, dy, dw, dh = lay['disp']
-d.rectangle([dx*S, dy*S, (dx+dw)*S, (dy+dh)*S], outline=(120, 100, 200, 255))
+(d.ellipse if lay.get('round_display') else d.rectangle)([dx*S, dy*S, (dx+dw)*S, (dy+dh)*S], outline=(120, 100, 200, 255))
 W = lay['W']
 for x, y in [(5.08*1.5, 3.0), (W - 5.08*1.5, 3.0), (5.08*1.5, 125.5), (W - 5.08*1.5, 125.5)]:
     panel.alpha_composite(screw, (int(x*S - screw.width/2), int(y*S - screw.height/2)))

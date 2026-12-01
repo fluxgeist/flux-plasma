@@ -53,9 +53,12 @@ xattr -dr com.apple.quarantine ~/Library/Application\ Support/Rack2/plugins-mac-
 - **Each loop (A, B, C)** has **SEND** and **RETURN** jacks. Patch SEND through any modules
   (delay, filter, reverb…) back into RETURN to put them inside that loop. With RETURN empty, the loop
   runs through its own short **LOOP ms** delay.
-- **Feedback grid:** rows are *from*, columns are *to*, and the diagonal is each loop's **SELF**
-  feedback. Every knob has a CV input (0–10 V adds the full range).
-- **Display:** drag the glowing puck to choose how much of each loop you hear (or use PAD X / PAD Y and their CV).
+- **The deck (middle)** is laid out like the app's circle: **A** up-right, **B** at the bottom, **C** up-left.
+  - **Outer ring:** each loop's two sends, labelled with where they go (→B, →C…). Each has a CV jack beside it
+    (0–10 V adds the full range).
+  - **Inner ring:** each loop's **SELF** feedback and **PRE** (input level), with a SELF CV jack between them.
+  - **Centre:** the plasma display. Drag the glowing puck to choose how much of each loop you hear
+    (or use PAD X / PAD Y and their CV).
 - **PING** (button or trigger) kicks all loops with a short noise burst. Turn up SELF and sends, then ping.
 - **SAFETY** on = soft clipping everywhere. **TRAILS** sets what keeps running when you switch a loop off.
 - Right-click → **Panic** clears all loops.

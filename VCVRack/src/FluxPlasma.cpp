@@ -250,8 +250,9 @@ struct LoopLight : GrayModuleLightWidget {
 	LoopLight() { addBaseColor(LOOP_COLORS[I]); }
 };
 
-// The deck: three glowing cells (A up-right, B down, C up-left) with plasma filaments to the
-// mix-pad puck. Drag anywhere in it to move the puck, like the app's mix pad.
+// The round deck in the middle of the panel: three glowing cells (A up-right, B down, C up-left,
+// like the slices around it) with plasma filaments to the mix-pad puck. Drag in it to move the puck,
+// like the app's mix pad.
 struct PlasmaDisplay : OpaqueWidget {
 	FluxPlasma* module = nullptr;
 	Vec dragPos;
@@ -279,6 +280,8 @@ struct PlasmaDisplay : OpaqueWidget {
 	}
 
 	void onButton(const ButtonEvent& e) override {
+		// Round display: clicks outside the circle belong to the knobs around it
+		if (e.pos.minus(center()).norm() > box.size.x * 0.5f) return;
 		if (e.action == GLFW_PRESS && e.button == GLFW_MOUSE_BUTTON_LEFT) {
 			e.consume(this);
 			dragPos = e.pos;
@@ -293,20 +296,16 @@ struct PlasmaDisplay : OpaqueWidget {
 
 	void draw(const DrawArgs& args) override {
 		NVGcontext* vg = args.vg;
-		nvgBeginPath(vg);
-		nvgRoundedRect(vg, 0, 0, box.size.x, box.size.y, mm2px(2.f));
-		nvgFillColor(vg, nvgRGB(0, 0, 0));
-		nvgFill(vg);
-		// faint pad area and ring
 		Vec c = center();
 		float r = radius();
 		nvgBeginPath(vg);
-		nvgRect(vg, c.x - r, c.y - r, 2 * r, 2 * r);
-		nvgStrokeColor(vg, nvgRGBA(255, 255, 255, 14));
-		nvgStrokeWidth(vg, 0.6f);
-		nvgStroke(vg);
+		nvgCircle(vg, c.x, c.y, box.size.x * 0.5f);
+		nvgFillColor(vg, nvgRGB(0, 0, 0));
+		nvgFill(vg);
+		// faint ring through the three cells
 		nvgBeginPath(vg);
 		nvgCircle(vg, c.x, c.y, r);
+		nvgStrokeWidth(vg, 0.6f);
 		nvgStrokeColor(vg, nvgRGBA(150, 120, 255, 22));
 		nvgStroke(vg);
 		OpaqueWidget::draw(args);
@@ -336,7 +335,6 @@ struct PlasmaDisplay : OpaqueWidget {
 		Vec puck = padToScreen(px, py);
 
 		nvgSave(vg);
-		nvgScissor(vg, 0, 0, box.size.x, box.size.y);
 		nvgGlobalCompositeOperation(vg, NVG_LIGHTER);
 
 		// Filaments from the puck to each cell, thicker and brighter the more of that loop you hear
@@ -432,6 +430,12 @@ struct FluxPlasmaWidget : ModuleWidget {
 		setModule(module);
 		setPanel(createPanel(asset::plugin(pluginInstance, "res/FluxPlasma.svg")));
 
+		// The display goes in first, under the knobs of the inner ring that come close to its edge
+		PlasmaDisplay* display = createWidget<PlasmaDisplay>(mm2px(DISPLAY[0]));
+		display->box.size = mm2px(DISPLAY_SIZE);
+		display->module = module;
+		addChild(display);
+
 		addChild(createWidget<ScrewBlack>(Vec(RACK_GRID_WIDTH, 0)));
 		addChild(createWidget<ScrewBlack>(Vec(box.size.x - 2 * RACK_GRID_WIDTH, 0)));
 		addChild(createWidget<ScrewBlack>(Vec(RACK_GRID_WIDTH, RACK_GRID_HEIGHT - RACK_GRID_WIDTH)));
@@ -450,11 +454,6 @@ struct FluxPlasmaWidget : ModuleWidget {
 		addParam(createParamCentered<CKSSThree>(mm2px(TRAILS[0]), module, M::TRAILS_PARAM));
 		addParam(createLightParamCentered<VCVLightLatch<MediumSimpleLight<WhiteLight>>>(mm2px(SAFETY[0]), module, M::SAFETY_PARAM, M::SAFETY_LIGHT));
 		addParam(createLightParamCentered<VCVLightBezel<WhiteLight>>(mm2px(PING_BTN[0]), module, M::PING_PARAM, M::PING_LIGHT));
-
-		PlasmaDisplay* display = createWidget<PlasmaDisplay>(mm2px(DISPLAY[0]));
-		display->box.size = mm2px(DISPLAY_SIZE);
-		display->module = module;
-		addChild(display);
 
 		addParam(createParamCentered<RoundSmallBlackKnob>(mm2px(PADX[0]), module, M::PADX_PARAM));
 		addParam(createParamCentered<RoundSmallBlackKnob>(mm2px(PADY[0]), module, M::PADY_PARAM));

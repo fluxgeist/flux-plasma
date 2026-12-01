@@ -31,7 +31,8 @@ rm -rf dist
 # SLUG/VERSION are given here so the build doesn't need jq. `make dist` builds, strips, fixes the
 # libRack link and signs the plugin into dist/Fluxgeist; its last step (zstd packaging) is optional.
 MK=Makefile; [ -f Makefile ] || MK=Makefile.rack
-make -f "$MK" -j"$(sysctl -n hw.ncpu)" RACK_DIR=Rack-SDK SLUG=Fluxgeist VERSION=2.0.0 dist || true
+VERSION=$(sed -n 's/.*"version": *"\([^"]*\)".*/\1/p' plugin.json)
+make -f "$MK" -j"$(sysctl -n hw.ncpu)" RACK_DIR=Rack-SDK SLUG=Fluxgeist VERSION="$VERSION" dist || true
 if [ ! -f dist/Fluxgeist/plugin.dylib ]; then
 	echo "Build failed, see the messages above."
 	exit 1

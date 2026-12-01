@@ -29,8 +29,8 @@ Installing a `.vcvplugin`: in Rack, **Help > Open user folder**, put the file in
 |---|---|
 | TRACK on + Flux Loop In / Out | Patch the loop's **SEND** into any modules and back into its **RETURN**. A patched RETURN = TRACK on. |
 | TRACK off | Leave RETURN empty: the loop runs through its own **LOOP ms** delay. |
-| Feedback matrix | 3x3 knobs (rows = from, columns = to, diagonal = SELF), each with a CV input (0-10 V adds the full range). |
-| Mix pad | Drag the puck in the display, or use PAD X / PAD Y (+ CV, V/10 added). |
+| The deck | Laid out like the app's circle: A up-right, B down, C up-left. Outer ring: each loop's sends (→ next loop on the clockwise side, → previous loop on the other). Inner ring: SELF and PRE. Every send and SELF has a CV input (0-10 V adds the full range). |
+| Mix pad | Drag the puck in the round display in the centre, or use PAD X / PAD Y (+ CV, V/10 added). |
 | PING | Button or trigger input. |
 | ID | Not needed: everything is cabled. |
 
